@@ -6,7 +6,9 @@ The exercises live on the site. This repo provides the environment and the start
 
 ## Open a lab
 
-- Lesson 03 · Lab 1 — [open in Codespaces](https://codespaces.new/warshet-barmaga/labs?devcontainer_path=.devcontainer/lesson-03-lab-1/devcontainer.json)
+- Lesson 03 · Lab 1 — [open in Codespaces](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1487276416&devcontainer_path=.devcontainer%2Flesson-03-lab-1%2Fdevcontainer.json&skip_quickstart=true)
+
+The link pins the repo, the `main` branch and that lab's devcontainer config, so it opens the right folder. The short form `https://codespaces.new/warshet-barmaga/labs?devcontainer_path=.devcontainer/lesson-03-lab-1/devcontainer.json` also works; the long one is what GitHub generates when you pick the config yourself.
 
 The link opens a fresh workspace with that lab's folder as the working directory and the `warsha-deploy` tree already created.
 
