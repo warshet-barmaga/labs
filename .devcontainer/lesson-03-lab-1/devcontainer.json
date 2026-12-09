@@ -1,6 +1,7 @@
 {
   "name": "Lesson 03 · Lab 1 — find where you are",
   "build": {
+    "context": "..",
     "dockerfile": "../Dockerfile"
   },
   "features": {
